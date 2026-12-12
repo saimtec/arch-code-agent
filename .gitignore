@@ -1,0 +1,29 @@
+# Provided professor inputs (kept local, excluded from git)
+Task1/
+.qodo/
+
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build & packaging outputs
+build/
+dist/
+*.spec
+
+# Secrets & local env
+.env
+.env.*
+*.key
+*.pem
+
+# Generated test outputs
+output/
+generated_*/
+sandbox_out/

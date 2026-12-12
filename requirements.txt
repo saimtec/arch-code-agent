@@ -1,0 +1,5 @@
+openai>=1.50.0
+customtkinter>=5.2.2
+pydantic>=2.7.0
+pytest>=8.0.0
+pyinstaller>=6.10.0
